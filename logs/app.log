@@ -1,0 +1,287 @@
+2025-07-29 16:28:21,748 - INFO - CSV data loaded into database successfully.
+2025-07-29 16:28:28,563 - INFO - Exported CSV: output/team_wise_wins.csv
+2025-07-29 16:28:29,166 - INFO - Saved plot: output/team_wise_wins.png
+2025-07-29 16:28:47,324 - INFO - Exported CSV: output/season_wise_performance.csv
+2025-07-29 16:28:54,019 - INFO - Exported CSV: output/toss_vs_match_wins.csv
+2025-07-29 16:29:02,144 - INFO - Exported CSV: output/top_10_batsmen.csv
+2025-07-29 16:29:02,548 - INFO - Saved plot: output/top_batsmen.png
+2025-07-29 16:29:08,094 - INFO - Exported CSV: output/top_10_bowlers.csv
+2025-07-29 16:29:08,591 - INFO - Saved plot: output/top_bowlers.png
+2025-07-29 16:31:38,032 - INFO - CSV data loaded into database successfully.
+2025-07-29 16:32:04,047 - INFO - Exported CSV: output/team_wise_wins.csv
+2025-07-29 16:32:04,637 - INFO - Saved plot: output/team_wise_wins.png
+2025-07-29 16:32:13,410 - INFO - Exported CSV: output/season_wise_performance.csv
+2025-07-29 16:32:16,870 - INFO - Exported CSV: output/toss_vs_match_wins.csv
+2025-07-29 16:32:19,380 - INFO - Exported CSV: output/top_10_batsmen.csv
+2025-07-29 16:32:19,786 - INFO - Saved plot: output/top_batsmen.png
+2025-07-29 16:32:22,571 - INFO - Exported CSV: output/top_10_bowlers.csv
+2025-07-29 16:32:22,979 - INFO - Saved plot: output/top_bowlers.png
+2025-07-29 16:32:25,976 - INFO - Exported CSV: output/top_mom_awards.csv
+2025-07-29 16:32:29,202 - INFO - Exported CSV: output/matches_per_season.csv
+2025-07-29 16:32:31,862 - INFO - Exported CSV: output/matches_per_venue.csv
+2025-07-29 16:32:33,695 - INFO - Exported CSV: output/top_strike_rate_batsmen.csv
+2025-07-29 16:32:37,083 - INFO - Exported CSV: output/top_economy_bowlers.csv
+2025-07-29 16:35:51,666 - INFO - CSV data loaded into database successfully.
+2025-07-29 16:35:56,986 - ERROR - Unexpected error occurred.
+Traceback (most recent call last):
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 241, in main
+    options[choice][1](conn)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+TypeError: view_saved_visualizations() takes 0 positional arguments but 1 was given
+2025-07-29 16:37:18,072 - INFO - CSV data loaded into database successfully.
+2025-07-29 21:56:58,447 - INFO - CSV data loaded into database successfully.
+2025-07-29 21:57:07,973 - INFO - Exported CSV: output/top_10_batsmen.csv
+2025-07-29 21:57:10,194 - INFO - Saved plot: output/top_batsmen.png
+2025-07-30 09:27:00,624 - INFO - CSV data loaded into database successfully.
+2025-08-01 10:59:19,376 - INFO - CSV data loaded into database successfully.
+2025-08-01 10:59:28,354 - INFO - Exported CSV: output/team_wise_wins.csv
+2025-08-01 10:59:29,649 - INFO - Saved plot: output/team_wise_wins.png
+2025-08-01 11:25:16,217 - INFO - CSV data loaded into database successfully.
+2025-08-01 11:25:23,036 - INFO - Exported CSV: output/season_wise_performance.csv
+2025-08-01 11:26:51,578 - INFO - Exported CSV: output/top_mom_awards.csv
+2025-08-01 11:27:37,077 - INFO - Exported CSV: output/season_wise_performance.csv
+2025-08-01 11:32:03,637 - INFO - CSV data loaded into database successfully.
+2025-08-01 11:32:06,431 - INFO - Exported CSV: output/team_wise_wins.csv
+2025-08-01 11:32:07,137 - INFO - Saved plot: output/team_wise_wins.png
+2025-08-01 11:32:27,495 - INFO - Exported CSV: output/matches_per_venue.csv
+2025-08-01 11:32:28,259 - INFO - Saved plot: output/matches_per_venue.png
+2025-08-01 11:32:45,091 - INFO - Exported CSV: output/season_wise_performance.csv
+2025-08-01 11:32:45,260 - ERROR - Unexpected error occurred.
+Traceback (most recent call last):
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 251, in main
+    options[choice][1](conn)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 80, in season_wise_performance
+    sns.barplot(x="season", y="wins", hue="team", data=df)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\categorical.py", line 2341, in barplot
+    p = _CategoricalAggPlotter(
+        data=data,
+    ...<4 lines>...
+        legend=legend,
+    )
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\categorical.py", line 67, in __init__
+    super().__init__(data=data, variables=variables)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_base.py", line 634, in __init__
+    self.assign_variables(data, variables)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_base.py", line 679, in assign_variables
+    plot_data = PlotData(data, variables)
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_core\data.py", line 58, in __init__
+    frame, names, ids = self._assign_variables(data, variables)
+                        ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_core\data.py", line 232, in _assign_variables
+    raise ValueError(err)
+ValueError: Could not interpret value `season` for `x`. An entry with this name does not appear in `data`.
+2025-08-01 11:33:32,186 - INFO - CSV data loaded into database successfully.
+2025-08-01 11:33:35,171 - INFO - Exported CSV: output/season_wise_performance.csv
+2025-08-01 11:33:35,482 - ERROR - Unexpected error occurred.
+Traceback (most recent call last):
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 251, in main
+    options[choice][1](conn)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 80, in season_wise_performance
+    sns.barplot(x="season", y="wins", hue="team", data=df)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\categorical.py", line 2341, in barplot
+    p = _CategoricalAggPlotter(
+        data=data,
+    ...<4 lines>...
+        legend=legend,
+    )
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\categorical.py", line 67, in __init__
+    super().__init__(data=data, variables=variables)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_base.py", line 634, in __init__
+    self.assign_variables(data, variables)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_base.py", line 679, in assign_variables
+    plot_data = PlotData(data, variables)
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_core\data.py", line 58, in __init__
+    frame, names, ids = self._assign_variables(data, variables)
+                        ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\seaborn\_core\data.py", line 232, in _assign_variables
+    raise ValueError(err)
+ValueError: Could not interpret value `season` for `x`. An entry with this name does not appear in `data`.
+2025-08-01 11:36:20,579 - INFO - CSV data loaded into database successfully.
+2025-08-01 11:36:23,255 - INFO - Exported CSV: output/season_wise_performance.csv
+2025-08-01 11:36:23,256 - ERROR - Unexpected error occurred.
+Traceback (most recent call last):
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'season'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 261, in main
+    options[choice][1](conn)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 88, in season_wise_performance
+    pivot_df = df.pivot(index="season", columns="team", values="wins").fillna(0).astype(int)
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 9346, in pivot
+    return pivot(self, index=index, columns=columns, values=values)
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\reshape\pivot.py", line 553, in pivot
+    index_list = [data[idx] for idx in com.convert_to_list_like(index)]
+                  ~~~~^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'season'
+2025-08-01 11:37:09,647 - INFO - CSV data loaded into database successfully.
+2025-08-01 11:37:12,383 - INFO - Exported CSV: output/top_economy_bowlers.csv
+2025-08-01 11:37:13,016 - INFO - Saved plot: output/top_economy_bowlers.png
+2025-08-01 11:37:37,414 - INFO - Exported CSV: output/toss_vs_match_wins.csv
+2025-08-01 11:37:38,004 - INFO - Saved plot: output/toss_vs_match_wins.png
+2025-08-01 16:03:12,567 - INFO - CSV data loaded into database successfully.
+2025-08-01 16:03:18,947 - INFO - Exported CSV: output/season_wise_performance.csv
+2025-08-01 16:03:18,947 - ERROR - Unexpected error occurred.
+Traceback (most recent call last):
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'season'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 261, in main
+    options[choice][1](conn)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 88, in season_wise_performance
+    pivot_df = df.pivot(index="season", columns="team", values="wins").fillna(0).astype(int)
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 9346, in pivot
+    return pivot(self, index=index, columns=columns, values=values)
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\reshape\pivot.py", line 553, in pivot
+    index_list = [data[idx] for idx in com.convert_to_list_like(index)]
+                  ~~~~^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'season'
+2025-08-01 16:03:33,333 - INFO - CSV data loaded into database successfully.
+2025-08-01 16:03:36,165 - INFO - Exported CSV: output/top_10_batsmen.csv
+2025-08-01 16:03:36,855 - INFO - Saved plot: output/top_batsmen.png
+2025-08-01 16:20:00,057 - INFO - CSV data loaded into database successfully.
+2025-08-01 16:20:02,892 - INFO - Exported CSV: output/team_wise_wins.csv
+2025-08-01 16:20:03,380 - INFO - Saved plot: output/team_wise_wins.png
+2025-08-01 16:20:09,866 - INFO - Exported CSV: output/team_wise_wins.csv
+2025-08-01 16:20:10,356 - INFO - Saved plot: output/team_wise_wins.png
+2025-08-01 16:20:16,803 - INFO - Exported CSV: output/toss_vs_match_wins.csv
+2025-08-01 16:20:17,263 - INFO - Saved plot: output/toss_vs_match_wins.png
+2025-08-01 16:22:51,173 - INFO - CSV data loaded into database successfully.
+2025-08-01 16:22:53,798 - INFO - Exported CSV: output/team_wise_wins.csv
+2025-08-01 16:22:54,283 - INFO - Saved plot: output/team_wise_wins.png
+2025-08-01 16:23:18,632 - ERROR - Unexpected error occurred.
+Traceback (most recent call last):
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 268, in main
+    options[choice][1](conn)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 86, in team_wise_performance
+    export_csv(df, "team_wise_wins")
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 45, in export_csv
+    df.to_csv(path, index=False)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\generic.py", line 3986, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        path_or_buf,
+        ^^^^^^^^^^^^
+    ...<14 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\formats\format.py", line 1014, in to_csv
+    csv_formatter.save()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ~~~~~~~~~~^
+        self.filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        storage_options=self.storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\io\common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: 'output'
+2025-08-01 16:23:26,859 - INFO - CSV data loaded into database successfully.
+2025-08-01 16:23:29,819 - INFO - Exported CSV: output/season_wise_performance.csv
+2025-08-01 16:23:29,819 - ERROR - Unexpected error occurred.
+Traceback (most recent call last):
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'season'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 268, in main
+    options[choice][1](conn)
+    ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\venky\OneDrive\Desktop\IPL_Analysis\ipl_analysis.py", line 99, in season_wise_performance
+    pivot_df = df.pivot(index="season", columns="team", values="wins").fillna(0).astype(int)
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 9346, in pivot
+    return pivot(self, index=index, columns=columns, values=values)
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\reshape\pivot.py", line 553, in pivot
+    index_list = [data[idx] for idx in com.convert_to_list_like(index)]
+                  ~~~~^^^^^
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 4107, in __getitem__
+    indexer = self.columns.get_loc(key)
+  File "C:\Users\venky\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: 'season'
+2025-08-01 16:23:37,366 - INFO - CSV data loaded into database successfully.
+2025-08-01 16:23:39,767 - INFO - Exported CSV: output/toss_vs_match_wins.csv
+2025-08-01 16:23:40,322 - INFO - Saved plot: output/toss_vs_match_wins.png
+2025-08-01 16:24:17,432 - INFO - Exported CSV: output/top_strike_rate_batsmen.csv
+2025-08-01 16:24:17,814 - INFO - Saved plot: output/top_strike_rate_batsmen.png
+2025-08-01 16:24:57,729 - INFO - Exported CSV: output/top_strike_rate_batsmen.csv
+2025-08-01 16:24:58,162 - INFO - Saved plot: output/top_strike_rate_batsmen.png
+2025-08-01 16:25:07,803 - INFO - Exported CSV: output/top_economy_bowlers.csv
+2025-08-01 16:25:08,113 - INFO - Saved plot: output/top_economy_bowlers.png
+2025-08-01 16:32:17,330 - INFO - CSV data loaded into database successfully.
+2025-08-01 16:32:25,288 - INFO - Exported CSV: output/top_10_batsmen.csv
+2025-08-01 16:32:25,807 - INFO - Saved plot: output/top_batsmen.png
+2025-08-01 16:33:49,326 - INFO - Exported CSV: output/matches_per_venue.csv
+2025-08-01 16:33:49,727 - INFO - Saved plot: output/matches_per_venue.png
+2025-08-01 16:44:57,434 - INFO - CSV data loaded into database successfully.
+2025-08-01 16:45:10,291 - INFO - Exported CSV: output/top_10_bowlers.csv
+2025-08-01 16:45:10,915 - INFO - Saved plot: output/top_bowlers.png
+2025-08-01 16:55:51,682 - INFO - CSV data loaded into database successfully.
+2025-08-01 16:55:58,085 - INFO - Exported CSV: output/team_wise_wins.csv
+2025-08-01 16:55:58,699 - INFO - Saved plot: output/team_wise_wins.png
+2025-08-02 12:31:10,407 - INFO - CSV data loaded into database successfully.
+2025-08-02 12:31:16,088 - INFO - Exported CSV: output/top_strike_rate_batsmen.csv
+2025-08-02 12:31:18,226 - INFO - Saved plot: output/top_strike_rate_batsmen.png
+2025-08-02 12:31:58,165 - INFO - Exported CSV: output/top_economy_bowlers.csv
+2025-08-02 12:31:58,517 - INFO - Saved plot: output/top_economy_bowlers.png
